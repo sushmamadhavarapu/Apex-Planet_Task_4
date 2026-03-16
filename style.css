@@ -1,0 +1,140 @@
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:#f0f4f8;
+}
+
+header{
+background:linear-gradient(90deg,#667eea,#4b4ba2);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1498050108023-c5249f4df085") no-repeat center center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:50px;
+background:rgba(0,0,0,0.5);
+padding:10px 20px;
+border-radius:10px;
+}
+
+.hero p{
+font-size:20px;
+background:rgba(0,0,0,0.5);
+padding:8px 15px;
+border-radius:10px;
+margin-top:10px;
+}
+
+section{
+padding:50px;
+text-align:center;
+}
+
+.about-container{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:30px;
+}
+
+.about-container img{
+width:250px;
+border-radius:15px;
+}
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.todo-box{
+background:white;
+padding:20px;
+border-radius:15px;
+width:300px;
+margin:auto;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+input,textarea,select{
+padding:10px;
+margin:10px;
+width:80%;
+}
+
+button{
+padding:10px 20px;
+background:#667eea;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#764ba2;
+}
+
+#taskList li{
+list-style:none;
+background:#eee;
+margin:5px;
+padding:8px;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.product{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+}
